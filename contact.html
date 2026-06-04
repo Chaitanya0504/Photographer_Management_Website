@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .carousel-inner img {
+    width: 100%;
+    height: 100%;
+  }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .navbar {
+      
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: rgb(237, 188, 96);
+    }
+
+    .navbar .logo {
+      font-size: 1.5em;
+      font-weight: bold;
+      color: #f44336;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar li {
+      margin-left: 25px;
+    }
+
+    .navbar a {
+      color:black;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #ff1100;
+    }
+
+    @media (max-width: 768px) {
+      .navbar ul {
+        flex-direction: column;
+        background-color: #111;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        display: none;
+      }
+
+      .navbar ul.active {
+        display: flex;
+      }
+    }
+
+    .name {
+      font-size: 30px;
+      color: rgb(36, 36, 81);
+      align-items: center;
+      
+    }
+    </style>
+    <body>
+
+  <nav class="navbar">
+    <div class="logo"><img src="logo1.1.png" height="140"></div>
+    <div class="name">
+      <b>WANDER LENS</b>
+    </div>
+    <ul id="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  
+<h1 style="color: green; align-items: center;">Contact Us</h1><br><br>
+<div class="add" style="margin-left: 40px;">
+    <b style="color: orange;">Chaitanya Patil</b><br><br>
+        <p>45, Rajarampuri 5th Lane
+            Kolhapur, Maharashtra 416008
+            India</p>
+        <p><b>Email:</b>  wanderlens01@example.com</p>
+        <p><b>Phone:</b> +901234567890</p>
+        <br><br>    
+
+<iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3632.530511777971!2d74.2437624!3d16.6958315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc1003e1c1d3b95%3A0xde6687aa936bc4fb!2s5th%20Ln%2C%20Poorvarang%2C%20Mahalaxminagar%2C%20Rajarampuri%2C%20Kolhapur%2C%20Maharashtra!5e1!3m2!1sen!2sin!4v1749059642522!5m2!1sen!2sin"
+            width="400" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe><br><br>
+       </div> 
+
+  </body>
+  </head>
+  </html>
